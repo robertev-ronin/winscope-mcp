@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "winscope": {
+      "command": "winscope",
+      "args": ["mcp"]
+    }
+  }
+}

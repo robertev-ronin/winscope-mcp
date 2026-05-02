@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WinScope.Cli/WinScope.Cli.csproj" />
+    <Project Path="src/WinScope.Core/WinScope.Core.csproj" />
+    <Project Path="src/WinScope.Mcp/WinScope.Mcp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WinScope.Tests/WinScope.Tests.csproj" />
+  </Folder>
+</Solution>

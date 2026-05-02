@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinScope.Core\WinScope.Core.csproj" />
+    <ProjectReference Include="..\WinScope.Mcp\WinScope.Mcp.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <AssemblyName>winscope</AssemblyName>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.1.0</Version>
+    <FileVersion>0.1.0.0</FileVersion>
+    <InformationalVersion>0.1.0</InformationalVersion>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>winscope</ToolCommandName>
+    <PackageId>winscope-mcp</PackageId>
+    <PackageVersion>0.1.0</PackageVersion>
+    <Title>WinScope MCP</Title>
+    <Authors>Robert Evans</Authors>
+    <Description>Safe Windows diagnostics for AI agents. Sysinternals power with MCP safety rails.</Description>
+    <PackageTags>dotnet-tool;cli;mcp;windows;sysinternals;diagnostics;ai</PackageTags>
+    <PackageProjectUrl>https://github.com/robertev-ronin/winscope-mcp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/robertev-ronin/winscope-mcp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>winscope-mcp-logo.png</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\docs\assets\winscope-mcp-logo.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

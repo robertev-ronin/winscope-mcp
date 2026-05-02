@@ -1,0 +1,17 @@
+{
+  "sysinternalsPath": "C:\\Tools\\Sysinternals",
+  "enableLiveSysinternalsFallback": false,
+  "policy": {
+    "mode": "readOnly",
+    "allowDumpCapture": false,
+    "allowProcessKill": false,
+    "allowServiceControl": false,
+    "allowRegistryWrite": false,
+    "allowRemoteExecution": false,
+    "allowNetworkListener": false,
+    "requireApprovalForSensitiveTools": true,
+    "maxExecutionSeconds": 30,
+    "maxOutputBytes": 1048576,
+    "redactSecrets": true
+  }
+}
